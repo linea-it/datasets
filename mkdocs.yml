@@ -70,7 +70,10 @@ nav:
       - Produtos científicos avançados: pt/sci_products/index.md
       - DES Y6 Gold IR: pt/sci_products/des_y6_gold_ir.md
       - LSST Photo-z Server: pt/sci_products/pzserver.md
-      - Redshifts Públicos: pt/sci_products/public_specz.md
+      - Redshifts públicos:
+          - DES: pt/sci_products/public_specz.md
+          - LSST: pt/sci_products/public_redshifts_lsst.md
+          - Roman: pt/sci_products/public_redshifts_roman.md
       - Predições de Ocultações Estelares : es/sci_products/occultations.md 
       - Catálogos de Aglomerados WaZP: pt/sci_products/wazp.md
   - Documentação: pt/docs.md
@@ -274,7 +277,10 @@ plugins:
                 - Advanced Science Products: en/sci_products/index.md
                 - DES Y6 Gold IR: en/sci_products/des_y6_gold_ir.md
                 - LSST Photo-z Server: en/sci_products/pzserver.md
-                - Public Redshifts: en/sci_products/public_specz.md
+                - Public Redshifts:
+                    - DES: en/sci_products/public_specz.md
+                    - LSST: en/sci_products/public_redshifts_lsst.md
+                    - Roman: en/sci_products/public_redshifts_roman.md
                 - Stellar Occultations Predictions: en/sci_products/occultations.md 
                 - WaZP Cluster Catalogs: en/sci_products/wazp.md
             - Documentation: en/docs.md
@@ -354,7 +360,10 @@ plugins:
                 - Productos científico avanzados: es/sci_products/index.md
                 - DES Y6 Gold IR: es/sci_products/des_y6_gold_ir.md
                 - LSST Photo-z Server: es/sci_products/pzserver.md                
-                - Redshifts Públicos: es/sci_products/public_specz.md
+                - Redshifts públicos:
+                    - DES: es/sci_products/public_specz.md
+                    - LSST: es/sci_products/public_redshifts_lsst.md
+                    - Roman: es/sci_products/public_redshifts_roman.md
                 - Predicciones de Ocultações Estelares: es/sci_products/occultations.md 
                 - Catálogos de Aglomerados WaZP: es/sci_products/wazp.md
             - Documentación: es/docs.md
